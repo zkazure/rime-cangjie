@@ -4,3 +4,6 @@ build/*/*/
 release/
 debug.log
 *複製*
+/build/
+/installation.yaml
+/user.yaml
