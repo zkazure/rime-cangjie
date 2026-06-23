@@ -2,7 +2,14 @@
 # encoding: utf-8
 
 patch:
-  translator/enable_user_dict: false  # 是否開啟用戶詞典
+  translator/enable_user_dict: false
+  translator/encode_commit_history: false
+  abc_segmentor/extra_tags: []
+
+  translator/preedit_format: []
+  translator/comment_format: []
+  reverse_lookup/comment_format: []
+
   # reverse_lookup/prefix: "`"         # 反查鍵
   menu/page_size: 4                  # 每頁候選字數
   key_binder/bindings:
