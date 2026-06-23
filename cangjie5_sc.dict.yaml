@@ -5,7 +5,7 @@
 # 使用前務必閱讀：
 # https://github.com/Jackchows/Cangjie5/blob/master/README.md 及
 # https://github.com/Jackchows/Cangjie5/blob/master/change_summary.md
-# 
+#
 # 相關項目：倉頡三代補完計畫
 # https://github.com/Arthurmcarthur/Cangjie3-Plus
 #
@@ -122391,7 +122391,6 @@ encoder:
 𫐢	xxyjr
 𨐐	xxyju
 𱝀	xxyjy
-文	xxyk
 𧴻	xxykb
 𨪣	xxykc
 𬨥	xxykd
@@ -125507,9 +125506,9 @@ encoder:
 𫐝	yjyro
 𨐷	yjyrs
 辡	yjytj
+文	yk
 头	yk
 达	yk
-文	yk
 𦝠	yk
 𣎆	yk
 𪰎	yka
